@@ -55,5 +55,3 @@ def gaussian_naive_bayes(X_train: list, y_train: list, X_test: list) -> list:
         prediction.append(predicted_class)
 
     return prediction
-
-    
