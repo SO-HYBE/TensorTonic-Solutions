@@ -131,6 +131,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Warmup + Linear Decay LR Schedule](https://www.tensortonic.com/problems/warmup-decay-lr?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute a learning-rate schedule with linear warmup followed by linear decay across training steps. |
 | [Implement Wasserstein Critic Loss](https://www.tensortonic.com/problems/wasserstein-critic-loss?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute the WGAN critic loss as the difference between mean fake and real critic scores, with the formula and tests in the browser. |
 | [Weighted Moving Average](https://www.tensortonic.com/problems/weighted-moving-average?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute a weighted moving average over complete time-series windows using normalized supplied weights. |
+| [Xavier Initialization](https://www.tensortonic.com/problems/xavier-initialization?utm_source=github&utm_medium=community&utm_campaign=solutions) | Scale raw weights into the Xavier uniform range using a bound derived from fan-in and fan-out. |
 | [Implement z-Score Standardization](https://www.tensortonic.com/problems/zscore-standardization?utm_source=github&utm_medium=community&utm_campaign=solutions) | Standardize NumPy features to zero mean and unit variance with explicit handling for constant columns. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/hybe?utm_source=github&utm_medium=community&utm_campaign=solutions)
